@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.vijay.keyboard">
+    <application
+        android:label="Vijay AI Keyboard"
+        android:icon="@mipmap/ic_launcher">
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3671846868229938~2610819371" />
+    </application>
+</manifest>
