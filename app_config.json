@@ -1,0 +1,9 @@
+{
+  "appName": "VijayAI Connect",
+  "admob": {
+    "appId": "ca-app-pub-3671846868229938~2610819371",
+    "bannerUnitId": "ca-app-pub-3671846868229938/1054195127",
+    "interstitialUnitId": "ca-app-pub-3671846868229938/8741113452",
+    "rewardedUnitId": "ca-app-pub-3671846868229938/9147188003"
+  }
+}
